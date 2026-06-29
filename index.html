@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fluid Simulation — dredondo</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <canvas id="canvas"></canvas>
+    <div id="ui">
+        <h1>Fluid Simulation</h1>
+        <p class="author">by dredondo</p>
+        <p>Click and drag to interact</p>
+        <div class="controls">
+            <label>
+                <span>Dye Color</span>
+                <input type="color" id="color" value="#00ffff">
+            </label>
+            <label>
+                <span>Radius</span>
+                <input type="range" id="radius" min="10" max="200" value="80">
+            </label>
+            <label>
+                <span>Viscosity</span>
+                <input type="range" id="viscosity" min="0" max="100" value="30">
+            </label>
+            <label>
+                <span>Diffusion</span>
+                <input type="range" id="diffusion" min="0" max="100" value="20">
+            </label>
+            <button id="reset">Reset</button>
+            <button id="screenshot">Screenshot</button>
+        </div>
+        <p class="hint">Press <kbd>H</kbd> to hide UI</p>
+    </div>
+    <div id="watermark">made by dredondo</div>
+    <script src="shaders.js"></script>
+    <script src="fluid.js"></script>
+    <script src="main.js"></script>
+</body>
+</html>
